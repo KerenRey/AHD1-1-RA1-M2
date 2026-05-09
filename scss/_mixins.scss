@@ -5,16 +5,18 @@
 }
 
 @mixin boton{
-    background-color: $color-secundario;
+    background-color: $color-terciario;
     color: $color-primario;
     border: none;
     padding: 10px;
     cursor: pointer;
     border-radius: 8px;
     font-weight: bold;
+    transition: 0.2s;
 
     &:hover{
-        background-color: $color-beige;
+        background-color: $color-oscuro;
+        transform: scale(1.05);
     }
 }
 

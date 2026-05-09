@@ -1,52 +1,60 @@
-<!-- 
-PROBLEMA:
-Una institución necestia un sitio web donde los usuarios puedan visualizar eventos disponibles (seminarios, talleres), ver detalles y acceder desde cualquier dispositivo.
-
-SOLUCIÓN:
-Crear un sitio web responsivo que muestre eventos en formato de tarjetas(cards), adaptables a diferentes pantallas, utilizando CSS Grid, Media Queries y SASS.
--->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema de Eventos</title>
+    <title>AHD1-1</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     
     <header class="header">
-        <h1>Eventos Disponibles</h1>
+        <h1>Gimnasio Fit</h1>
     </header>
 
+    <section class="hero">
+        <h2>Transforma tu cuerpo</h2>
+    </section>
+
     <main class="contenedor">
-        <section class="grid-eventos">
+        <!-- PLANES -->
+         <h2>Planes de entrenamiento</h2>
+         <section class="grid-planes">
             <div class="card">
-                <h3>Seminario de Desarrollo Web</h3>
-                <p>Aprende sobre desarrollo web</p>
-                <button onclick="verDetalle('Desarrollo Web')">Ver más</button>
+                <h3>Básico</h3>
+                <p>Acceso general al gimnasio</p>
+                <button onclick="Inscribirse('Básico')">Inscribirse</button>
             </div>
             <div class="card">
-                <h3>Taller de HTML5</h3>
-                <p>Aprende sobre los fundamentos semanticos.</p>
-                <button onclick="verDetalle('Fundamentos HTML5')">Ver más</button>
+                <h3>Premium</h3>
+                <p>Clases grupales</p>
+                <button onclick="Inscribirse('Premium')">Inscribirse</button>
             </div>
             <div class="card">
-                <h3>Taller de CSS3</h3>
-                <p>Aprende sobre los fundamentos de hojas de estilo en cascada.</p>
-                <button onclick="verDetalle('Fundamentos de CSS3')">Ver más</button>
+                <h3>PRO</h3>
+                <p>Entrenador Personal</p>
+                <button onclick="Inscribirse('PRO')">Inscribirse</button>
+            </div>
+         </section>
+
+         <!-- ENTRENADORES -->
+          <h2>Entrenadores</h2>
+          <section class="grid-entrenadores"> 
+            <div class="card">
+                <h3>David Roberto</h3>
+                <p>Entrenador de fuerza</p>
+                <button onclick="entrenador('David Roberto')">Seleccionar entrenador</button>
             </div>
             <div class="card">
-                <h3>Seminario de Frameworks</h3>
-                <p>Aprende sobre las arquitecturas de estas potentes tecnologías.</p>
-                <button onclick="verDetalle('Fundamentos de los Frameworks')">Ver más</button>
+                <h3>Andrea Desiree</h3>
+                <p>Entrenadora de Crossfit</p>
+                <button onclick="entrenador('Andrea Desiree')">Seleccionar entrenador</button>
             </div>
-        </section>
+          </section>
     </main>
 
     <footer class="footer">
-        <p>2026 Plataforma de Eventos INTECAP22222</p>
+        <p>2026 Gimnasio Fit</p>
     </footer>
 
     <script src="js/app.js"></script>
